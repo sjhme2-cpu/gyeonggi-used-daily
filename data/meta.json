@@ -7,7 +7,7 @@
  "team": "하나캐피탈 경기중고차지점",
  "news_title": "자동차금융 현장 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_gyeonggi_used_daily",
  "send_at": "09:00",
  "web_url": "https://sjhme2-cpu.github.io/gyeonggi-used-daily",
  "hub_url": ""
