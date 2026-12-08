@@ -90,6 +90,23 @@
   /* 뉴스레터 이름 */
   .about .wrap{padding-top:40px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:32px}
   .mascot{display:block;width:92px;height:144px;margin-right:8px}
+  /* 별웅이 오늘의 동작: 날짜마다 하나씩 돌아가며 바뀜 */
+  .mascot{transform-origin:50% 100%}
+  .mascot.mv-wave{animation:mv-wave 2.4s ease-in-out infinite}
+  .mascot.mv-hop{animation:mv-hop 1.6s ease-in-out infinite}
+  .mascot.mv-nod{animation:mv-nod 2s ease-in-out infinite}
+  .mascot.mv-look{animation:mv-look 4s ease-in-out infinite}
+  .mascot.mv-wiggle{animation:mv-wiggle 1.2s ease-in-out infinite}
+  .mascot.mv-spin{animation:mv-spin 5s ease-in-out infinite}
+  .mascot.mv-breathe{animation:mv-breathe 2.6s ease-in-out infinite}
+  @keyframes mv-wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+  @keyframes mv-hop{0%,60%,100%{transform:translateY(0) scaleY(1)}20%{transform:translateY(0) scaleY(.92)}40%{transform:translateY(-16px) scaleY(1.04)}}
+  @keyframes mv-nod{0%,100%{transform:rotate(0)}30%{transform:rotate(6deg) translateY(2px)}60%{transform:rotate(0)}}
+  @keyframes mv-look{0%,40%{transform:scaleX(1)}50%,90%{transform:scaleX(-1)}100%{transform:scaleX(1)}}
+  @keyframes mv-wiggle{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-3px) rotate(-3deg)}75%{transform:translateX(3px) rotate(3deg)}}
+  @keyframes mv-spin{0%,70%{transform:rotateY(0)}85%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+  @keyframes mv-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+  @media (prefers-reduced-motion: reduce){.mascot[class*="mv-"]{animation:none}}
   .about h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
   .about p{margin:16px 0 0;font-size:17px;line-height:1.7;color:var(--sub);max-width:40em}
   .facts{margin:20px 0 0;display:flex;flex-wrap:wrap;font-size:15px}
@@ -665,6 +682,7 @@
       </dl>
     </div>
     <img class="mascot" src="img/character.png" width="92" height="144" alt="">
+    <script>(function(){var m=document.querySelector('.mascot');if(!m)return;var k=['mv-wave','mv-hop','mv-nod','mv-look','mv-wiggle','mv-spin','mv-breathe'];var d=new Date(Date.now()+9*3600e3);var n=Math.floor(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())/864e5);m.classList.add(k[n%k.length]);})();</script>
   </div>
 </section>
 
