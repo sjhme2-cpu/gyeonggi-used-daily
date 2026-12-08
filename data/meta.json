@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "gyeonggi-used-daily",
+ "name": "경기중고차지점 Daily Newsletter",
+ "cover_word": "USED",
+ "description": "중고차 시장·경쟁사 프로모션·규제와 주요 지표를 평일 오전 9시에 정리합니다.",
+ "frequency_label": "평일 오전 9시",
+ "team": "하나캐피탈 경기중고차지점",
+ "news_title": "자동차금융 현장 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "09:00",
+ "web_url": "https://sjhme2-cpu.github.io/gyeonggi-used-daily",
  "hub_url": ""
 }
